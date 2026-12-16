@@ -35,6 +35,7 @@ I used ChatGPT to write the SQL statements that clean and load the data from the
 ## Restore the database
 
 The repository root contains [pharma_dump.sql](pharma_dump.sql), a plain-text PostgreSQL dump with the table definitions and their loaded data. Use PostgreSQL 19 to restore the dump. Run these commands from the repository root against an empty database. Create it first if needed.
+Dump شامل داده‌های ۱۴۰۰ تا ۱۴۰۳ است و تحلیل روی ۱۴۰۱ و ۱۴۰۲ انجام شده.
 
 ```sh
 createdb -h localhost -p 5433 -U postgres pharma
